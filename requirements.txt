@@ -1,0 +1,10 @@
+
+streamlit>=1.48.0
+plotly>=5.20.0
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+requests
+beautifulsoup4
